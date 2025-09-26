@@ -1,7 +1,138 @@
+:root {
+	--color-green-lighter: hsl(148, 38%, 91%);
+	--color-green-medium: hsl(169, 82%, 27%);
+	--color-red: hsl(0, 66%, 54%);
+	--color-white: hsl(0, 0%, 100%);
+	--color-grey-medium: hsl(186, 15%, 59%);
+	--color-grey-darker: hsl(187, 24%, 22%);
+
+	--border-radius: 3px;
+
+	--padding-inputs: 0.75rem;
+
+	--gap-inputs: 0.5rem;
+
+	--form-space: 1.35rem;
+
+	--label-space: 0.65rem;
+}
+
 *,
 ::before,
 ::after {
 	box-sizing: border-box;
 	padding: 0;
 	margin: 0;
+}
+
+body {
+	width: 100%;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	color: var(--color-grey-darker);
+	background: var(--color-green-lighter);
+	padding: 1px;
+}
+
+header,
+main {
+	margin: auto;
+	max-width: 572px;
+}
+
+.main-container {
+	background: var(--color-white);
+	width: 50%;
+	margin: 4rem auto 0;
+	padding: 4rem;
+	border-radius: 0.5rem;
+}
+
+header {
+	margin-bottom: 2rem;
+	margin-top: 0rem;
+}
+
+main {
+	background: var();
+}
+
+form,
+form * {
+	display: block;
+}
+
+input {
+	padding: var(--padding-inputs);
+	outline: none;
+}
+
+.form-field {
+	border: none;
+}
+
+.form-field__container {
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+.form-field__container--radio {
+	padding: var(--padding-inputs);
+}
+
+.form-field__borders {
+	border: 1px solid var(--color-grey-medium);
+	border-radius: var(--border-radius);
+}
+
+.form-field__submit {
+	display: block;
+	width: 100%;
+	border: none;
+	background: var(--color-green-medium);
+	color: var(--color-green-lighter);
+	font-family: inherit;
+}
+
+.form-field__space {
+	margin-bottom: var(--form-space);
+}
+
+.label-input-box {
+	display: flex;
+	flex-direction: column;
+}
+
+.label-input-box--container {
+	width: 50%;
+}
+
+.label-input-box--reverse {
+	flex-direction: row-reverse;
+	justify-content: start;
+	gap: var(--gap-inputs);
+}
+
+.label-input-box--radio {
+	padding: var(--padding-inputs);
+}
+
+.form-field__label {
+}
+
+.form-field__required {
+	display: flex;
+	gap: 0.2rem;
+	justify-content: start;
+	align-items: end;
+	margin-bottom: var(--label-space);
+}
+
+.form-field__required::after {
+	content: "*";
+	margin-left: 0.31rem;
+	font-size: 0.83rem;
+	margin-bottom: 6px;
+	color: var(--color-green-medium);
+	font-weight: 600;
 }

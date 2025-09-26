@@ -7,8 +7,76 @@
 		<link rel="stylesheet" href="styles.css" />
 	</head>
 	<body>
-		<header></header>
-		<main></main>
+		<div class="main-container">
+			<header>
+				<h1>Contact Us</h1>
+			</header>
+			<main>
+				<form action="">
+					<fieldset class="form-field form-field--personal form-field__space">
+						<legend></legend>
+						<div class="form-field__container form-field__space">
+							<div class="label-input-box label-input-box--container">
+								<label class="form-field__label form-field__required" for="first-name">First Name</label>
+								<input class="form-field__borders" type="text" id="first-name" />
+							</div>
+							<div class="label-input-box label-input-box--container">
+								<label class="form-field__label form-field__required" for="last-name">Last Name</label>
+								<input class="form-field__borders" type="text" id="last-name" />
+							</div>
+						</div>
+						<div class="label-input-box label-input-box--">
+							<label class="form-field__label form-field__required" for="email-address"
+								>Email Address</label
+							>
+							<input class="form-field__borders" type="email" id="email-address" />
+						</div>
+					</fieldset>
+					<fieldset class="form-field form-field--radio form-field__space">
+						<legend class="form-field__required">Query Type</legend>
+						<div class="form-field__container">
+							<div
+								class="label-input-box label-input-box--radio label-input-box--reverse label-input-box--container form-field__borders">
+								<label class="form-field__label" for="general-enquiry">General Enquiry</label>
+								<input class="form-field__borders" type="radio" name="queryType" id="general-enquiry" />
+							</div>
+							<div
+								class="label-input-box label-input-box--radio label-input-box--reverse label-input-box--container form-field__borders">
+								<label class="form-field__label" for="support-request">Support Request</label>
+								<input class="form-field__borders" type="radio" name="queryType" id="support-request" />
+							</div>
+						</div>
+					</fieldset>
+					<fieldset class="form-field form-field--textcheck">
+						<legend></legend>
+						<div class="label-input-box label-input-box-- form-field__space">
+							<label class="form-field__label form-field__required" for="contact-message">Message</label>
+							<textarea name="" id="contact-message" class="form-field__borders"></textarea>
+						</div>
+						<div class="label-input-box label-input-box--reverse form-field__space">
+							<label class="form-field__label form-field__required" for="consent-check"
+								>I consent to being contacted by the team</label
+							>
+							<input class="form-field__borders" type="checkbox" id="consent-check" />
+						</div>
+					</fieldset>
+					<fieldset class="form-field form-field--submit">
+						<legend></legend>
+						<div class="label-input-box label-input-box--reverse">
+							<label
+								class="form-field__label"
+								for="submit-button"
+								class="form-field__label--tohide"></label>
+							<input
+								class="form-field__borders form-field__submit"
+								type="button"
+								value="Submit"
+								id="submit-button" />
+						</div>
+					</fieldset>
+				</form>
+			</main>
+		</div>
 		<footer></footer>
 	</body>
 </html>
